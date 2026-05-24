@@ -14,7 +14,7 @@ MyPets is a Minecraft Paper plugin that combines a **pet management system** wit
 
 | Section | Audience | Description |
 |---------|----------|-------------|
-| [⚡ Getting Started](getting-started/installation.md) | Everyone | Installation & configuration |
+| [⚡ Getting Started](# Installation & Configuration) | Everyone | Installation & configuration |
 | [🐴 Pet System](pets/overview.md) | All players | How to get and manage pets |
 | [⌨️ Pet Commands](pets/commands.md) | All players | All `/pet` command usage |
 | [🌾 Farm System](farms/overview.md) | All players | Farm creation and usage |

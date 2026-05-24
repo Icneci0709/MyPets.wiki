@@ -14,15 +14,15 @@ MyPets is a Minecraft Paper plugin that combines a **pet management system** wit
 
 | Section | Audience | Description |
 |---------|----------|-------------|
-| [⚡ Getting Started](# Installation & Configuration) | Everyone | Installation & configuration |
-| [🐴 Pet System](pets/overview.md) | All players | How to get and manage pets |
-| [⌨️ Pet Commands](pets/commands.md) | All players | All `/pet` command usage |
-| [🌾 Farm System](farms/overview.md) | All players | Farm creation and usage |
-| [⌨️ Farm Commands](farms/commands.md) | All players | All `/farm` command usage |
-| [🚩 Farm Flags](farms/flags.md) | Admins/Premium users | Control what others can do in your farm |
-| [🔧 Admin Commands](admin-commands.md) | Server admins | `/mp` admin commands |
-| [📜 Permissions](farms/permissions.md) | Server admins | Full permission list |
-| [❓ FAQ](faq.md) | Everyone | Common questions answered first |
+| [⚡ Getting Started] | Everyone | Installation & configuration |
+| [🐴 Pet System] | All players | How to get and manage pets |
+| [⌨️ Pet Commands] | All players | All `/pet` command usage |
+| [🌾 Farm System] | All players | Farm creation and usage |
+| [⌨️ Farm Commands] | All players | All `/farm` command usage |
+| [🚩 Farm Flags] | Admins/Premium users | Control what others can do in your farm |
+| [🔧 Admin Commands] | Server admins | `/mp` admin commands |
+| [📜 Permissions] | Server admins | Full permission list |
+| [❓ FAQ] | Everyone | Common questions answered first |
 
 ## 🌟 Features
 

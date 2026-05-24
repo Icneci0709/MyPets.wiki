@@ -34,7 +34,7 @@
 
 ## Q: What's the difference between free and premium?
 
-**A:** See the [home page](index.md#free-vs-premium) for a comparison table. Premium unlocks pet sealing, farm permission flags, the 54-slot chest GUI, multi-pet leash teleport, and more.
+**A:** See the home page for a comparison table. Premium unlocks pet sealing, farm permission flags, the 54-slot chest GUI, multi-pet leash teleport, and more.
 
 ---
 
